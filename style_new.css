@@ -476,31 +476,29 @@ img {
 
 .side-by-side-images {
     display: flex;
-    gap: 20px;
     justify-content: center;
     align-items: flex-start;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
 .side-by-side-images figure {
-    width: 500px;
-    max-width: 48%;
     margin: 0;
     text-align: center;
+    max-width: 45%;
 }
 
 .side-by-side-images img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border: 1px solid #555;
-    box-sizing: border-box;
+    height: 400px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .side-by-side-images figcaption {
-    margin-top: 6px;
+    margin-top: 8px;
     font-size: 0.9em;
-    font-style: italic;
+    text-align: center;
 }
 
 .image-item {
