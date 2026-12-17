@@ -62,6 +62,31 @@ h2.gallery-title {
   margin: 20px 0;
 }
 
+sup a {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+sup a:hover {
+    text-decoration: underline;
+}
+
+.historical-sources li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+    scroll-margin-top: 20px;
+}
+
+.historical-sources li:target {
+    background-color: #fff3cd;
+    border-radius: 4px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 .notes-text {
   flex: 1;
 }
